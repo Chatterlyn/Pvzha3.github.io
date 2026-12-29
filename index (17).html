@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Plants vs. Zombies 3: MEGA VIBE EDITION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-wrapper">
+    <!-- Верхняя панель управления -->
+    <header id="top-bar">
+        <div id="resources">
+            <div class="res-box sun-box" title="Солнышки">
+                <span>☀️</span>
+                <span id="sun-val">150</span>
+            </div>
+            <div class="res-box taco-box" title="Мем-Тако для ульты (Plant Food)">
+                <span>🌮</span>
+                <span id="taco-val">1</span>
+            </div>
+        </div>
+
+        <div id="seed-bank"></div>
+
+        <div id="tools">
+            <button id="taco-btn" class="tool-btn" title="Активировать Ульту (Мем-Тако) на выбранное растение">🌮 УЛЬТА</button>
+            <button id="shovel-btn" class="tool-btn" title="Выкопать растение">⛏️</button>
+            <button id="sound-btn" class="tool-btn" title="Вкл/Выкл синтезатор звука">🔊</button>
+            <div id="stats">
+                <div id="mode-badge">☀️ ДЕНЬ</div>
+                <div>Волна: <span id="wave-val">1</span></div>
+                <div>Счёт: <span id="score-val">0</span></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Игровой экран -->
+    <main id="canvas-container">
+        <canvas id="gameCanvas" width="1020" height="560"></canvas>
+
+        <!-- Стартовый / Финальный оверлей -->
+        <div id="overlay-screen">
+            <div class="badge-new">MEGA UPDATE v2.0 • HTML + CSS + JS</div>
+            <h1 id="overlay-title">PVZ 3: MEGA VIBE EDITION</h1>
+            <p id="overlay-desc">
+                Огромная сборка с процедурным звуком, дневным и ночным режимами, системой ульты (<b>Мем-Тако 🌮</b>),
+                боссом <b>Гаргантюа-Гигачадом</b>, <b>Кабачком из PvZ 1</b> и <b>Звездофруктом из PvZ 2</b>!
+            </p>
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="day">☀️ ДНЕВНОЙ ГАЗОН</button>
+                <button class="mode-btn" data-mode="night">🌙 НОЧНОЙ ХАРДКОР</button>
+            </div>
+            <button id="start-btn">ЗАПУСТИТЬ ВАЙБ!</button>
+        </div>
+
+        <!-- Баннер босса -->
+        <div id="boss-banner" class="hidden">⚠️ ВНИМАНИЕ: ГИГАЧАД-ГАРГАНТЮА НА ГАЗОНЕ! ⚠️</div>
+    </main>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
